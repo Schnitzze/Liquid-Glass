@@ -1,0 +1,42 @@
+{
+  "name": "liquid-glass",
+  "version": "1.0.0",
+  "description": "Physically-based Liquid Glass for the web - Snell refraction, spectral dispersion, Fresnel, liquid merging, press glow, spring physics",
+  "type": "module",
+  "main": "dist/liquid-glass.js",
+  "module": "dist/liquid-glass.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/liquid-glass.esm.js",
+      "require": "./dist/liquid-glass.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "liquid-glass",
+    "glassmorphism",
+    "refraction",
+    "webgl",
+    "shader",
+    "ui",
+    "design-system"
+  ],
+  "author": "Liquid Glass Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liquid-glass/liquid-glass.git"
+  },
+  "devDependencies": {
+    "terser": "^5.51.4",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
